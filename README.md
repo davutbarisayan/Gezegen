@@ -6,7 +6,7 @@
 
 ### Özel Eğitim Kurumları ve Kurslar İçin Yeni Nesil Evrak, Kurs ve Denetim Stüdyosu
 
-[![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v5.3.0-007AFF?style=for-the-badge)](../../releases/latest)
+[![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v5.4.0-007AFF?style=for-the-badge)](../../releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Windows-5856D6?style=for-the-badge)](../../releases/latest)
 [![Web Sitesi](https://img.shields.io/badge/Tan%C4%B1t%C4%B1m%20Sitesi-davutbarisayan.com%2Fgezegen-0EA5E9?style=for-the-badge)](https://davutbarisayan.com/gezegen)
 [![Lisans](https://img.shields.io/badge/Lisans-Kapal%C4%B1%20Kaynak%20Kurum%20Lisans%C4%B1-34C759?style=for-the-badge)](LISANS.md)
@@ -39,7 +39,17 @@
 - **Kurs Defteri & Yoklama Çizelgesi:** Resmî tatil paketlerini otomatik tanıyan ders planlayıcı ve Excel/CSV sürükle-bırak kursiyer aktarımı.
 - **Belge Stüdyosu:** QR doğrulamalı sertifika/katılım belgesi, Kayıt Sözleşmesi + KVKK + Veli Muvafakatnamesi, 5 hazır kurs tutanağı ve toplu belge (Mail Merge).
 
-### MEB Rehberlik ve Denetim Hazırlık Merkezi (v5.3 Yeniliği)
+### v5.4 Yenilikleri — Deneyim, Güvenlik & Günlük Operasyon
+- **3 Günlük (72 Saat) Tam Deneme & Tek Tıkla Örnek Veri Modu:** Kurulum rehberi dışındaki 3 günlük tam deneme süresi (deneme PDF'lerinde ince `"DENEME SÜRÜMÜ"` filigranı; lisans etkinleştirildiğinde otomatik kalkar) + tek tıkla **"Örnek Kurum Verileriyle İncele / Temizle"**.
+- **Çevrimdışı Mini PDF & e-Özel Evrak Aracı (KVKK Dostu):** İnternete dosya yüklemeden JPG/PNG fotoğraflardan PDF oluşturma, çoklu PDF birleştirme, sayfa aralığı ayırma ve **e-Özel / MEBBİS (`<1 MB`)** boyutuna sıkıştırma.
+- **Excel'den Toplu Kursiyer İçe Aktarma & Kardeş/Aile Özeti:** Hazır Excel şablonuyla onlarca öğrenciyi saniyeler içinde aktarma, kardeş indirimi ve **Aile Toplu Ödeme Özeti PDF**.
+- **Veli Bilgilendirme Karnesi PDF & Resmî Kayıt Fiyat Teklifi PDF:** Kursiyer devam/sınav/taksit özeti karnesi ve Ön Kayıt CRM entegreli, QR doğrulamalı kurumsal fiyat teklifi (+ WhatsApp paylaşımı).
+- **Mali Müşavir Aylık Ön Muhasebe Excel'i:** Ödeme türüne göre (IBAN / Nakit / Kredi Kartı) ayrılmış 3 sekmeli aylık muhasebe paketi.
+- **Kurs Bitirme & Sertifika Teslim Evrak Seti (4 PDF):** Sınav komisyonu görevlendirme, değerlendirme tutanağı, seri nolu belge kayıt defteri ve imzalı sertifika zimmet çizelgesi.
+- **Kurum Antetli Duyuru & Pano Afişi PDF + Personel İzin Dilekçesi PDF + Opsiyonel Birebir Özel Ders/Etüt Paketi.**
+- **Kurucu PIN Kilidi, Sade Menü (Modül Aç/Kapa), Çoklu Şube Konsolide Panosu, Kapanışta Sessiz Otomatik Yedekleme (Son 5 ZIP) & Lisanslı Kullanıcılara Öncelikli RustDesk Destek Butonu.**
+
+### MEB Rehberlik ve Denetim Hazırlık Merkezi
 - **Resmî MEB Teftiş Kurulu Kontrol Çizelgesi:** MEB Teftiş Kurulu Başkanlığı'nın resmî Rehberlik ve Denetim Rehberindeki tüm fiziki koşullar, **12 maddelik Tablo 1 (Deprem, Yangın ve Afet Güvenliği)**, eğitim-öğretim, yönetim/İK, mali/SGK, opsiyonel Covid-19 ve izleme/gelişim maddeleri tek çizelgede; her madde için `Uygun ✓` / `Eksik !` / `Bekliyor` / `Uygulanmaz (N/A)` ve kurum notu desteği.
 - **Periyodik Yapılması Gerekenler Takvimi:** **Günlük, Haftalık, Aylık, Dönemlik ve Yıllık** MEB yükümlülük listesi (her yeni periyotta otomatik yenilenir + kuruma özel görev eklenebilir).
 - **Otomatik Canlı Sistem Taraması & Hazırlık Skoru (%):** Çalışma izni bitişleri, eksik kursiyer özlük evrakları, e-Özel'e işlenmemiş kayıtlar, ücret tarifesi/IBAN, kontenjan/çakışma ve süreli evraklar canlı taranarak anlık **Denetim Hazırlık Skoru (%)** hesaplanır.
@@ -68,8 +78,8 @@ En güncel kurulum paketlerini sağdaki **[Releases](../../releases/latest)** b�
 
 | Platform | Paket | Minimum Sistem |
 | --- | --- | --- |
-| **macOS (Apple Silicon)** | `Gezegen-macOS-AppleSilicon-5.3.0.dmg` | macOS 13.0 Ventura ve üzeri |
-| **Windows (64-bit)** | `Gezegen-Windows-Kurulum-5.3.0.exe` | Windows 10 / 11 (WebView2) |
+| **macOS (Apple Silicon)** | `Gezegen-macOS-AppleSilicon-5.4.0.dmg` | macOS 13.0 Ventura ve üzeri |
+| **Windows (64-bit)** | `Gezegen-Windows-Kurulum-5.4.0.exe` | Windows 10 / 11 (WebView2) |
 
 ### macOS Kurulum Notu
 1. İndirdiğiniz `.dmg` dosyasını açın ve **Gezegen.app** simgesini **Applications (Uygulamalar)** klasörüne sürükleyin.
@@ -78,22 +88,22 @@ En güncel kurulum paketlerini sağdaki **[Releases](../../releases/latest)** b�
    - **Sistem Ayarları → Gizlilik ve Güvenlik** altından **"Yine de Aç"** butonuna tıklayın.
 
 ### Windows Kurulum Notu
-1. `Gezegen-Windows-Kurulum-5.3.0.exe` dosyasını çalıştırın.
+1. `Gezegen-Windows-Kurulum-5.4.0.exe` dosyasını çalıştırın.
 2. Windows SmartScreen uyarısı çıkarsa **"Ek bilgi"** → **"Yine de çalıştır"** seçeneği ile kurulumu tamamlayın.
 
 ---
 
-## Kurulum Rehberi, 10 Dakikalık Deneme ve Kurum Lisansı
+## Kurulum Rehberi, 3 Günlük Deneme ve Kurum Lisansı
 
-1. Uygulama ilk açıldığında **Kurulum Rehberi** sizi karşılar. **Kurulum rehberi adımları 10 dakikalık deneme süresinden düşmez.**
-2. Kurulum tamamlandıktan sonra uygulama açılır ve tek seferlik **10 dakikalık ücretsiz deneme** başlar.
-3. Deneme süresi sonunda ekran kilitlenir ve lisans aktivasyon ekranı açılır.
+1. Uygulama ilk açıldığında **Kurulum Rehberi** sizi karşılar. **Kurulum rehberi adımları 3 günlük deneme süresinden düşmez.**
+2. Kurulum tamamlandıktan sonra uygulama açılır ve tek seferlik **3 günlük (72 saat) ücretsiz tam deneme** başlar (deneme PDF çıktılarında ince `"DENEME SÜRÜMÜ"` filigranı bulunur).
+3. Deneme süresi sonunda ekran kilitlenir ve lisans aktivasyon ekranı açılır; lisans etkinleştirildiğinde tüm verileriniz korunur ve filigran otomatik kalkar.
 4. **Kurum Lisansı:**
    - **Tek seferlik ödeme (IBAN)** — aylık veya yıllık abonelik yoktur.
    - Tek bir kurum lisansı ile **10 bilgisayara kadar** (macOS & Windows karışık) kullanım hakkı.
    - Lisans kodları her cihaza özel tek kullanımlık kriptografik imza ile üretilir.
    - Bilgisayar değişikliği veya format durumunda eski cihaz kaldırılarak yeni cihazınız için ücretsiz lisans kodu teslim edilir.
-   - Kurulum ve lisanslama aşamasında dilerseniz **RustDesk** üzerinden ücretsiz uzaktan kurulum desteği sağlanır.
+   - Kurulum ve lisanslama aşamasında **RustDesk** üzerinden ücretsiz uzaktan destek sağlanır; lisanslı kullanıcılar Ayarlar'dan tek tıkla öncelikli teknik destek hattına bağlanabilir.
    - Uygulama içindeki **"WhatsApp ile Lisans Talep Et"** butonuna tıkladığınızda cihaz bilgileriniz otomatik hazırlanarak geliştirici ekibimize iletilir.
 
 ---
