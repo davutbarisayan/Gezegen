@@ -1,2 +1,93 @@
+<div align="center">
+
+<img src="logo.png" alt="Gezegen Logo" width="128" />
+
 # Gezegen
-Özel Eğitim Kurumları İçin Tek Merkezden Evrak, Kurs ve Denetim Stüdyosu
+
+### Özel Eğitim Kurumları ve Kurslar İçin Yeni Nesil Evrak, Kurs ve Denetim Stüdyosu
+
+[![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v5.1.0-007AFF?style=for-the-badge)](../../releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Windows-5856D6?style=for-the-badge)](../../releases/latest)
+[![Lisans](https://img.shields.io/badge/Lisans-Kapal%C4%B1%20Kaynak%20Kurum%20Lisans%C4%B1-34C759?style=for-the-badge)](LISANS.md)
+
+**Gezegen**, özel kurslar ve eğitim kurumlarının tüm resmî yazışma, kurs defteri, yoklama çizelgesi, QR kodlu sertifika, kayıt sözleşmesi/KVKK, personel puantajı, gelen-giden evrak arşivi ve MEB denetim dosyası süreçlerini tek bir modern **Apple Liquid Glass** masaüstü uygulamasında birleştirir.
+
+> **Not:** Bu depo yalnızca **Gezegen** uygulamasının resmî kurulum dosyalarını ([Releases](../../releases/latest)), sürüm notlarını ve tanıtım dokümanlarını barındırır. Uygulama kapalı kaynaklıdır; kaynak kod içermez.
+
+<br/>
+
+[macOS (Apple Silicon) İndir](../../releases/latest) &nbsp;•&nbsp; [Windows Kurulum İndir](../../releases/latest) &nbsp;•&nbsp; [WhatsApp ile Kurum Lisansı Al](https://wa.me/905546178797?text=Merhaba%2C%20Gezegen%20uygulamas%C4%B1%20i%C3%A7in%20Kurum%20Lisans%C4%B1%20%2810%20cihaza%20kadar%2C%20Mac%20%26%20Windows%29%20hakk%C4%B1nda%20bilgi%20ve%20IBAN%20almak%20istiyorum.)
+
+</div>
+
+---
+
+## Öne Çıkan Özellikler
+
+### Belge ve Resmî Yazışma
+- **Resmî Üstyazı & Makam Oluru:** Tek tıkla standartlara uygun **Word (.docx)** ve **PDF** çıktısı, canlı A4 önizleme.
+- **Resmî Yazışma Detayları:** İlgi (arşivden tek tıkla ekleme), Dağıtım (Gereği / Bilgi), Paraf bloğu, Makam Oluru ve kurum logosu/kaşe desteği.
+- **PDF Ek Birleştirme:** Ek PDF belgelerini sürükle-bırak ile tek dosya halinde birleştirme.
+- **Otomatik Yıllık Evrak Sayacı & Şablon Kütüphanesi:** Elle değiştirilebilir yıllık sayaç, hazır üstyazı şablonları ve geçmiş yazıları tek tıkla klonlama.
+
+### Eğitim, Kurs ve Belge Stüdyosu
+- **Aktif Kurslar Havuzu ("Tek Kurs Kartı → Tüm Belgeler"):** Bir kez tanımlanan kurs kartından tek tıkla Kurs Defteri, Devamsızlık Çizelgesi, QR Kodlu Sertifika ve Kayıt Sözleşmesi üretimi.
+- **Haftalık Derslik Programı & Çakışma Kontrolü:** Eğitmen ve sınıf çakışmalarını otomatik tespit eden haftalık pano ve duvar çıktısı PDF.
+- **Kurs Defteri & Yoklama Çizelgesi:** Resmî tatil paketlerini otomatik tanıyan ders planlayıcı ve Excel/CSV sürükle-bırak kursiyer aktarımı.
+- **Belge Stüdyosu:** QR doğrulamalı sertifika/katılım belgesi, Kayıt Sözleşmesi + KVKK + Veli Muvafakatnamesi, 5 hazır kurs tutanağı ve toplu belge (Mail Merge).
+
+### Personel, Takvim, Evrak Arşivi ve Denetim
+- **Personel Kartları & Aylık Ders Saati Puantajı:** Çalışma izni ve sözleşme bitiş uyarıları, aylık eğitmen ders saati PDF/Excel puantajı.
+- **Gelen / Giden Evrak Arşivi & PDF İçi Arama:** Süreli evrak (termin) takibi, etiketler, cevap ilişkisi, PDF içeriğinde tam metin arama ve yıllık Kayıt Defteri (PDF/Excel).
+- **Tek Tıkla Denetim Dosyası:** Tarihli klasör (`Denetim_Dosyasi_YYYY-AA-GG/`) içinde tüm evraklar, kurs kayıtları, personel durumu ve özet raporlar.
+- **Görsel Hatırlatma Takvimi:** Yıllık MEB takvimi, izin bitişleri ve süreli evrak terminleri tek ekranda.
+- **Esnek Depolama & Güvenli Yedekleme:** iCloud Drive (eşzamanlamalı) veya eşzamanlamasız Sabit Klasör (Yerel / OneDrive / Google Drive / Dropbox), şube profilleri, çoklu kullanıcı kaydı ve tek tıkla ZIP yedek.
+
+---
+
+## İndirme ve Kurulum
+
+En güncel kurulum paketlerini sağdaki **[Releases](../../releases/latest)** bölümünden indirebilirsiniz.
+
+| Platform | Paket | Minimum Sistem |
+| --- | --- | --- |
+| **macOS (Apple Silicon)** | `Gezegen-macOS-AppleSilicon-5.1.0.dmg` | macOS 13.0 Ventura ve üzeri |
+| **Windows (64-bit)** | `Gezegen-Windows-Kurulum-5.1.0.exe` | Windows 10 / 11 (WebView2) |
+
+### macOS Kurulum Notu
+1. İndirdiğiniz `.dmg` dosyasını açın ve **Gezegen.app** simgesini **Applications (Uygulamalar)** klasörüne sürükleyin.
+2. İlk açılışta macOS geliştirici doğrulaması uyarısı görünürse:
+   - Uygulamalar klasöründe **Gezegen** üzerine sağ tıklayıp **Aç** seçeneğini seçin, *veya*
+   - **Sistem Ayarları → Gizlilik ve Güvenlik** altından **"Yine de Aç"** butonuna tıklayın.
+
+### Windows Kurulum Notu
+1. `Gezegen-Windows-Kurulum-5.1.0.exe` dosyasını çalıştırın.
+2. Windows SmartScreen uyarısı çıkarsa **"Ek bilgi"** → **"Yine de çalıştır"** seçeneği ile kurulumu tamamlayın.
+
+---
+
+## Kurulum Rehberi, 10 Dakikalık Deneme ve Kurum Lisansı
+
+1. Uygulama ilk açıldığında **Kurulum Rehberi** sizi karşılar. **Kurulum rehberi adımları 10 dakikalık deneme süresinden düşmez.**
+2. Kurulum tamamlandıktan sonra uygulama açılır ve tek seferlik **10 dakikalık ücretsiz deneme** başlar.
+3. Deneme süresi sonunda ekran kilitlenir ve lisans aktivasyon ekranı açılır.
+4. **Kurum Lisansı:**
+   - **Tek seferlik ödeme (IBAN)** — aylık veya yıllık abonelik yoktur.
+   - Tek bir kurum lisansı ile **10 bilgisayara kadar** (macOS & Windows karışık) kullanım hakkı.
+   - Lisans kodları her cihaza özel tek kullanımlık kriptografik imza ile üretilir.
+   - Bilgisayar değişikliği veya format durumunda eski cihaz kaldırılarak yeni cihazınız için ücretsiz lisans kodu teslim edilir.
+   - Uygulama içindeki **"WhatsApp ile Lisans Talep Et"** butonuna tıkladığınızda cihaz bilgileriniz otomatik hazırlanarak geliştirici ekibimize iletilir.
+
+---
+
+## Otomatik Güncelleme Kontrolü
+
+Uygulama içinden **Ayarlar & Lisans → GitHub Releases Güncelleme Denetimi** bölümüne bu deponun adını (`KULLANICI_ADINIZ/Gezegen`) girdiğinizde Gezegen yeni sürüm yayınlandığını otomatik kontrol eder ve doğrudan indirme bağlantısını sunar.
+
+---
+
+## Lisans ve Telif
+
+Gezegen kapalı kaynaklı, tescilli bir yazılımdır. Kullanım koşulları için [LISANS.md](LISANS.md) dosyasına göz atın.
+
+© 2026 Gezegen Yazılım. Tüm hakları saklıdır.
