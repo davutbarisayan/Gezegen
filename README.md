@@ -80,12 +80,6 @@ En güncel kurulum paketlerini sağdaki **[Releases](../../releases/latest)** b�
 
 ---
 
-## Otomatik Güncelleme Kontrolü
-
-Uygulama içinden **Ayarlar & Lisans → GitHub Releases Güncelleme Denetimi** bölümüne bu deponun adını (`KULLANICI_ADINIZ/Gezegen`) girdiğinizde Gezegen yeni sürüm yayınlandığını otomatik kontrol eder ve doğrudan indirme bağlantısını sunar.
-
----
-
 ## Lisans ve Telif
 
 Gezegen kapalı kaynaklı, tescilli bir yazılımdır. Kullanım koşulları için [LISANS.md](LISANS.md) dosyasına göz atın.
