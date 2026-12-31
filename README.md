@@ -6,7 +6,7 @@
 
 ### Özel Eğitim Kurumları ve Kurslar İçin Yeni Nesil Evrak, Kurs ve Denetim Stüdyosu
 
-[![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v5.2.0-007AFF?style=for-the-badge)](../../releases/latest)
+[![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v5.3.0-007AFF?style=for-the-badge)](../../releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Windows-5856D6?style=for-the-badge)](../../releases/latest)
 [![Lisans](https://img.shields.io/badge/Lisans-Kapal%C4%B1%20Kaynak%20Kurum%20Lisans%C4%B1-34C759?style=for-the-badge)](LISANS.md)
 
@@ -36,7 +36,13 @@
 - **Kurs Defteri & Yoklama Çizelgesi:** Resmî tatil paketlerini otomatik tanıyan ders planlayıcı ve Excel/CSV sürükle-bırak kursiyer aktarımı.
 - **Belge Stüdyosu:** QR doğrulamalı sertifika/katılım belgesi, Kayıt Sözleşmesi + KVKK + Veli Muvafakatnamesi, 5 hazır kurs tutanağı ve toplu belge (Mail Merge).
 
-### Finans, Kursiyer, CRM ve Operasyon (v5.2 Yenilikleri)
+### MEB Rehberlik ve Denetim Hazırlık Merkezi (v5.3 Yeniliği)
+- **Resmî MEB Teftiş Kurulu Kontrol Çizelgesi:** MEB Teftiş Kurulu Başkanlığı'nın resmî Rehberlik ve Denetim Rehberindeki tüm fiziki koşullar, **12 maddelik Tablo 1 (Deprem, Yangın ve Afet Güvenliği)**, eğitim-öğretim, yönetim/İK, mali/SGK, opsiyonel Covid-19 ve izleme/gelişim maddeleri tek çizelgede; her madde için `Uygun ✓` / `Eksik !` / `Bekliyor` / `Uygulanmaz (N/A)` ve kurum notu desteği.
+- **Periyodik Yapılması Gerekenler Takvimi:** **Günlük, Haftalık, Aylık, Dönemlik ve Yıllık** MEB yükümlülük listesi (her yeni periyotta otomatik yenilenir + kuruma özel görev eklenebilir).
+- **Otomatik Canlı Sistem Taraması & Hazırlık Skoru (%):** Çalışma izni bitişleri, eksik kursiyer özlük evrakları, e-Özel'e işlenmemiş kayıtlar, ücret tarifesi/IBAN, kontenjan/çakışma ve süreli evraklar canlı taranarak anlık **Denetim Hazırlık Skoru (%)** hesaplanır.
+- **Tek Tıkla MEB Denetim Hazırlık & Eksik Tespit Raporu PDF:** Müfettiş gelmeden önce tüm eksikleri mevzuat dayanaklarıyla raporlayın.
+
+### Finans, Kursiyer, CRM ve Operasyon
 - **Resmî MEB Kursiyer Kayıt Sözleşmesi (Md. 53) & Kursiyer Kartları:** Birebir 2 sayfalık MEB formu + 2 nüsha + KVKK + Özlük Evrak Kontrolü + **"e-Özel'e İşlendi"** takibi.
 - **Taksit & Tahsilat Takibi + QR Makbuz:** Otomatik taksit planı, gecikme uyarıları, çevrimdışı QR kodlu **Tahsilat Makbuzu PDF** ve IBAN'lı WhatsApp hatırlatması.
 - **MEB Yönetmelik Md. 56 Ücret İadesi Hesaplayıcı:** %10 kesinti + görülen ders saati hesabıyla tek tıkla **Kayıt İptali & Ücret İadesi Tutanağı PDF**.
@@ -59,8 +65,8 @@ En güncel kurulum paketlerini sağdaki **[Releases](../../releases/latest)** b�
 
 | Platform | Paket | Minimum Sistem |
 | --- | --- | --- |
-| **macOS (Apple Silicon)** | `Gezegen-macOS-AppleSilicon-5.2.0.dmg` | macOS 13.0 Ventura ve üzeri |
-| **Windows (64-bit)** | `Gezegen-Windows-Kurulum-5.2.0.exe` | Windows 10 / 11 (WebView2) |
+| **macOS (Apple Silicon)** | `Gezegen-macOS-AppleSilicon-5.3.0.dmg` | macOS 13.0 Ventura ve üzeri |
+| **Windows (64-bit)** | `Gezegen-Windows-Kurulum-5.3.0.exe` | Windows 10 / 11 (WebView2) |
 
 ### macOS Kurulum Notu
 1. İndirdiğiniz `.dmg` dosyasını açın ve **Gezegen.app** simgesini **Applications (Uygulamalar)** klasörüne sürükleyin.
