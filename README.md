@@ -8,15 +8,18 @@
 
 [![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v5.3.0-007AFF?style=for-the-badge)](../../releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Windows-5856D6?style=for-the-badge)](../../releases/latest)
+[![Web Sitesi](https://img.shields.io/badge/Tan%C4%B1t%C4%B1m%20Sitesi-davutbarisayan.com%2Fgezegen-0EA5E9?style=for-the-badge)](https://davutbarisayan.com/gezegen)
 [![Lisans](https://img.shields.io/badge/Lisans-Kapal%C4%B1%20Kaynak%20Kurum%20Lisans%C4%B1-34C759?style=for-the-badge)](LISANS.md)
 
 **Gezegen**, özel kurslar ve eğitim kurumlarının tüm resmî yazışma, kurs defteri, yoklama çizelgesi, QR kodlu sertifika, kayıt sözleşmesi/KVKK, personel puantajı, gelen-giden evrak arşivi ve MEB denetim dosyası süreçlerini tek bir modern **Apple Liquid Glass** masaüstü uygulamasında birleştirir.
 
+> **Tanıtım Sitesi:** Detaylı özellikler, etkileşimli önizleme ve sıkça sorulan sorular için [davutbarisayan.com/gezegen](https://davutbarisayan.com/gezegen) sayfasını ziyaret edebilirsiniz.
+>
 > **Not:** Bu depo yalnızca **Gezegen** uygulamasının resmî kurulum dosyalarını ([Releases](../../releases/latest)), sürüm notlarını ve tanıtım dokümanlarını barındırır. Uygulama kapalı kaynaklıdır; kaynak kod içermez.
 
 <br/>
 
-[macOS (Apple Silicon) İndir](https://github.com/davutbarisayan/Gezegen/releases/latest) &nbsp;•&nbsp; [Windows Kurulum İndir](https://github.com/davutbarisayan/Gezegen/releases/latest) &nbsp;•&nbsp; [WhatsApp ile Kurum Lisansı Al](https://wa.me/905546178797?text=Merhaba%2C%20Gezegen%20uygulamas%C4%B1%20i%C3%A7in%20Kurum%20Lisans%C4%B1%20%2810%20cihaza%20kadar%2C%20Mac%20%26%20Windows%29%20hakk%C4%B1nda%20bilgi%20ve%20IBAN%20almak%20istiyorum.)
+[Tanıtım Sitesi](https://davutbarisayan.com/gezegen) &nbsp;•&nbsp; [macOS (Apple Silicon) İndir](https://github.com/davutbarisayan/Gezegen/releases/latest) &nbsp;•&nbsp; [Windows Kurulum İndir](https://github.com/davutbarisayan/Gezegen/releases/latest) &nbsp;•&nbsp; [WhatsApp ile Kurum Lisansı Al](https://wa.me/905546178797?text=Merhaba%2C%20Gezegen%20uygulamas%C4%B1%20i%C3%A7in%20Kurum%20Lisans%C4%B1%20%2810%20cihaza%20kadar%2C%20Mac%20%26%20Windows%29%20hakk%C4%B1nda%20bilgi%20ve%20IBAN%20almak%20istiyorum.)
 
 </div>
 
@@ -75,7 +78,7 @@ En güncel kurulum paketlerini sağdaki **[Releases](../../releases/latest)** b�
    - **Sistem Ayarları → Gizlilik ve Güvenlik** altından **"Yine de Aç"** butonuna tıklayın.
 
 ### Windows Kurulum Notu
-1. `Gezegen-Windows-Kurulum-5.1.0.exe` dosyasını çalıştırın.
+1. `Gezegen-Windows-Kurulum-5.3.0.exe` dosyasını çalıştırın.
 2. Windows SmartScreen uyarısı çıkarsa **"Ek bilgi"** → **"Yine de çalıştır"** seçeneği ile kurulumu tamamlayın.
 
 ---
