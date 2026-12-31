@@ -93,6 +93,7 @@ En güncel kurulum paketlerini sağdaki **[Releases](../../releases/latest)** b�
    - Tek bir kurum lisansı ile **10 bilgisayara kadar** (macOS & Windows karışık) kullanım hakkı.
    - Lisans kodları her cihaza özel tek kullanımlık kriptografik imza ile üretilir.
    - Bilgisayar değişikliği veya format durumunda eski cihaz kaldırılarak yeni cihazınız için ücretsiz lisans kodu teslim edilir.
+   - Kurulum ve lisanslama aşamasında dilerseniz **RustDesk** üzerinden ücretsiz uzaktan kurulum desteği sağlanır.
    - Uygulama içindeki **"WhatsApp ile Lisans Talep Et"** butonuna tıkladığınızda cihaz bilgileriniz otomatik hazırlanarak geliştirici ekibimize iletilir.
 
 ---
