@@ -6,7 +6,8 @@
 Bu yazılım ve beraberindeki tüm belgeler, görseller ve derlenmiş ikili paketler kapalı kaynaklıdır ve tüm fikrî mülkiyet hakları **Gezegen Yazılım**'a aittir.
 
 ## 1. Deneme Süresi
-- Gezegen, kurulum rehberi tamamlandıktan sonra her cihazda **tek seferlik 10 dakikalık** ücretsiz değerlendirme süresi sunar.
+- Gezegen, kurulum rehberi tamamlandıktan sonra her cihazda **tek seferlik 3 günlük (72 saat)** ücretsiz değerlendirme süresi sunar.
+- Deneme süresi boyunca üretilen PDF belgelerinde ince `"GEZEGEN DENEME SÜRÜMÜ"` filigranı bulunur; lisans etkinleştirildiğinde filigran otomatik olarak kalkar.
 - Deneme süresi sona erdiğinde yazılım lisans ekranında kilitlenir; geçerli bir Kurum Lisansı girilmeden kullanılamaz.
 
 ## 2. Kurum Lisansı Kapsamı
