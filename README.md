@@ -6,7 +6,7 @@
 
 ### Özel Eğitim Kurumları ve Kurslar İçin Yeni Nesil Evrak, Kurs ve Denetim Stüdyosu
 
-[![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v5.1.0-007AFF?style=for-the-badge)](../../releases/latest)
+[![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v5.2.0-007AFF?style=for-the-badge)](../../releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Windows-5856D6?style=for-the-badge)](../../releases/latest)
 [![Lisans](https://img.shields.io/badge/Lisans-Kapal%C4%B1%20Kaynak%20Kurum%20Lisans%C4%B1-34C759?style=for-the-badge)](LISANS.md)
 
@@ -16,7 +16,7 @@
 
 <br/>
 
-[macOS (Apple Silicon) İndir](../../releases/latest) &nbsp;•&nbsp; [Windows Kurulum İndir](../../releases/latest) &nbsp;•&nbsp; [WhatsApp ile Kurum Lisansı Al](https://wa.me/905546178797?text=Merhaba%2C%20Gezegen%20uygulamas%C4%B1%20i%C3%A7in%20Kurum%20Lisans%C4%B1%20%2810%20cihaza%20kadar%2C%20Mac%20%26%20Windows%29%20hakk%C4%B1nda%20bilgi%20ve%20IBAN%20almak%20istiyorum.)
+[macOS (Apple Silicon) İndir](https://github.com/davutbarisayan/Gezegen/releases/latest) &nbsp;•&nbsp; [Windows Kurulum İndir](https://github.com/davutbarisayan/Gezegen/releases/latest) &nbsp;•&nbsp; [WhatsApp ile Kurum Lisansı Al](https://wa.me/905546178797?text=Merhaba%2C%20Gezegen%20uygulamas%C4%B1%20i%C3%A7in%20Kurum%20Lisans%C4%B1%20%2810%20cihaza%20kadar%2C%20Mac%20%26%20Windows%29%20hakk%C4%B1nda%20bilgi%20ve%20IBAN%20almak%20istiyorum.)
 
 </div>
 
@@ -36,6 +36,14 @@
 - **Kurs Defteri & Yoklama Çizelgesi:** Resmî tatil paketlerini otomatik tanıyan ders planlayıcı ve Excel/CSV sürükle-bırak kursiyer aktarımı.
 - **Belge Stüdyosu:** QR doğrulamalı sertifika/katılım belgesi, Kayıt Sözleşmesi + KVKK + Veli Muvafakatnamesi, 5 hazır kurs tutanağı ve toplu belge (Mail Merge).
 
+### Finans, Kursiyer, CRM ve Operasyon (v5.2 Yenilikleri)
+- **Resmî MEB Kursiyer Kayıt Sözleşmesi (Md. 53) & Kursiyer Kartları:** Birebir 2 sayfalık MEB formu + 2 nüsha + KVKK + Özlük Evrak Kontrolü + **"e-Özel'e İşlendi"** takibi.
+- **Taksit & Tahsilat Takibi + QR Makbuz:** Otomatik taksit planı, gecikme uyarıları, çevrimdışı QR kodlu **Tahsilat Makbuzu PDF** ve IBAN'lı WhatsApp hatırlatması.
+- **MEB Yönetmelik Md. 56 Ücret İadesi Hesaplayıcı:** %10 kesinti + görülen ders saati hesabıyla tek tıkla **Kayıt İptali & Ücret İadesi Tutanağı PDF**.
+- **Gelir–Gider & Kârlılık + Aylık Yönetici Raporu:** Aylık/yıllık kârlılık tablosu, opsiyonel eğitmen hakediş aktarımı, Excel çıktısı, MEB Ücret Tarifesi PDF ve tek tıkla **Aylık Kurucu Özet Raporu PDF**.
+- **Ön Kayıt CRM & API'siz Toplu WhatsApp:** Aday veli takibi (tek tıkla kursiyere dönüştürme) ve seçili kurs/geciken taksit/adaylar için kişiselleştirilmiş toplu WhatsApp gönderim merkezi.
+- **Opsiyonel Modüller & Akıllı Hatırlatıcılar:** Dijital yoklama + MEB 1/5 devamsızlık uyarısı, Sınav Sonuç Çizelgesi PDF, Derslik kapasite/demirbaş takibi, Doğum Günü & Biten Kurs yenileme uyarıları, Ofis Görev Panosu, Kurum Özel Filigranı ve açılışta sessiz otomatik güncelleme bildirimi.
+
 ### Personel, Takvim, Evrak Arşivi ve Denetim
 - **Personel Kartları & Aylık Ders Saati Puantajı:** Çalışma izni ve sözleşme bitiş uyarıları, aylık eğitmen ders saati PDF/Excel puantajı.
 - **Gelen / Giden Evrak Arşivi & PDF İçi Arama:** Süreli evrak (termin) takibi, etiketler, cevap ilişkisi, PDF içeriğinde tam metin arama ve yıllık Kayıt Defteri (PDF/Excel).
@@ -51,8 +59,8 @@ En güncel kurulum paketlerini sağdaki **[Releases](../../releases/latest)** b�
 
 | Platform | Paket | Minimum Sistem |
 | --- | --- | --- |
-| **macOS (Apple Silicon)** | `Gezegen-macOS-AppleSilicon-5.1.0.dmg` | macOS 13.0 Ventura ve üzeri |
-| **Windows (64-bit)** | `Gezegen-Windows-Kurulum-5.1.0.exe` | Windows 10 / 11 (WebView2) |
+| **macOS (Apple Silicon)** | `Gezegen-macOS-AppleSilicon-5.2.0.dmg` | macOS 13.0 Ventura ve üzeri |
+| **Windows (64-bit)** | `Gezegen-Windows-Kurulum-5.2.0.exe` | Windows 10 / 11 (WebView2) |
 
 ### macOS Kurulum Notu
 1. İndirdiğiniz `.dmg` dosyasını açın ve **Gezegen.app** simgesini **Applications (Uygulamalar)** klasörüne sürükleyin.
@@ -77,6 +85,12 @@ En güncel kurulum paketlerini sağdaki **[Releases](../../releases/latest)** b�
    - Lisans kodları her cihaza özel tek kullanımlık kriptografik imza ile üretilir.
    - Bilgisayar değişikliği veya format durumunda eski cihaz kaldırılarak yeni cihazınız için ücretsiz lisans kodu teslim edilir.
    - Uygulama içindeki **"WhatsApp ile Lisans Talep Et"** butonuna tıkladığınızda cihaz bilgileriniz otomatik hazırlanarak geliştirici ekibimize iletilir.
+
+---
+
+## Otomatik Güncelleme Kontrolü
+
+Uygulama içinden **Ayarlar & Lisans → GitHub Releases Güncelleme Denetimi** bölümünde varsayılan olarak `davutbarisayan/Gezegen` tanımlıdır; yeni sürüm yayınlandığında tek tıkla haberdar olabilirsiniz.
 
 ---
 
